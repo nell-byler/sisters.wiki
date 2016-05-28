@@ -1,19 +1,9 @@
-# Order of the Argent Shroud (1850pts) #
+# Adepta Sororitas #
 
-## Adepta Sororitas: Codex (2013) (Combined Arms Detachment) (1775pts) ##
+## Order of the Argent Shroud: Sisters Nephilim (1850pts) ##
 
 ### No Force Org Slot (257pts) ###
-* #### Ministorum Priest (41pts) ####
 
-    Boltgun (1pts), Chainsword, Frag & Krak Grenades, Rosarius, The Litanies of Faith (15pts)
-
-    *Independent Character, War Hymns, Zealot*
-
-    **Ministorum Priest:** Unit Type:Infantry (Character)|WS:3|BS:3|S:3|T:3|W:1|I:3|A:2|Ld:7|Save:5+
-
-    **The Litanies of Faith:** Description: The bearer, the bearer’s unit and any Independent Character that has joined the bearer’s unit automatically pass any Leadership test required when attempting to use either an Act of Faith or a War Hymn. 
-
-    **Boltgun:** Range:24"|Strength:4|AP:5|Type:Rapid Fire
 * #### Sororitas Command Squad (216pts) ####
 
     Act of Faith: Endless Crusade, Frag & Krak Grenades, Melta Bombs (25pts)
@@ -53,6 +43,18 @@
     **Meltagun:** Range:12"|Strength:8|AP:1|Type:Assault 1, Melta
 
     **Storm Bolter:** Range:24"|Strength:4|AP:5|Type:Assault 2
+
+* #### Ministorum Priest (41pts) ####
+
+    Boltgun (1pts), Chainsword, Frag & Krak Grenades, Rosarius, The Litanies of Faith (15pts)
+
+    *Independent Character, War Hymns, Zealot*
+
+    **Ministorum Priest:** Unit Type:Infantry (Character)|WS:3|BS:3|S:3|T:3|W:1|I:3|A:2|Ld:7|Save:5+
+
+    **The Litanies of Faith:** Description: The bearer, the bearer’s unit and any Independent Character that has joined the bearer’s unit automatically pass any Leadership test required when attempting to use either an Act of Faith or a War Hymn. 
+
+    **Boltgun:** Range:24"|Strength:4|AP:5|Type:Rapid Fire
 
 ### HQ (280pts) ###
 * #### Canoness (145pts) ####
